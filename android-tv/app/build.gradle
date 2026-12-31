@@ -1,0 +1,40 @@
+plugins {
+    id("com.android.application")
+}
+
+// One version for the dashboard and its shell: 2026.12.002 -> versionCode 202612002.
+def version = file("../../VERSION").text.trim()
+def parts = (version =~ /^(\d{4})\.(\d{2})\.(\d{3})$/)
+if (!parts.matches()) throw new GradleException("VERSION is not yyyy.mm.nnn: $version")
+
+android {
+    namespace = "cz.foxikiot.sentinel.dashboard"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "cz.foxikiot.sentinel.dashboard"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = (parts.group(1) as int) * 100000 + (parts.group(2) as int) * 1000 + (parts.group(3) as int)
+        versionName = version
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false // no signing here: the release is signed by the packaging of Sentinel
+        }
+    }
+
+    lint {
+        checkReleaseBuilds = false
+    }
+}
+
+dependencies {
+    testImplementation("junit:junit:4.13.2")
+}

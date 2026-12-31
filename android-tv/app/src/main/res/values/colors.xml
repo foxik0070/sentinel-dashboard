@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The colours of the page of the dashboard (static/app.css). -->
+<resources>
+    <color name="bg">#0f0f0f</color>
+    <color name="panel">#1a1a1a</color>
+    <color name="line">#333333</color>
+    <color name="text">#ffffff</color>
+    <color name="muted">#b0b0b0</color>
+    <color name="accent">#4aa8f0</color>
+    <color name="on_accent">#06213b</color>
+    <color name="warning">#fb9a55</color>
+    <color name="icon_background">#24214a</color>
+</resources>
