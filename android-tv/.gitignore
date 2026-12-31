@@ -1,0 +1,8 @@
+.gradle/
+build/
+local.properties
+*.apk
+*.keystore
+*.jks
+*.p12
+app/src/main/res/raw/
