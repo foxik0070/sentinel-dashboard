@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_title">Vyberte svůj Sentinel Dashboard, nebo napište jeho adresu</string>
+    <string name="save">Připojit</string>
+    <string name="bad_address">Zadejte adresu HTTPS, například https://dashboard.example.org (bez cesty a jména uživatele).</string>
+    <string name="unreachable">Nelze otevřít %1$s\n%2$s\n\nDalší pokus za 15 s.\nAdresu změníte podržením tlačítka Zpět.</string>
+    <string name="bad_certificate">Certifikát adresy %1$s není důvěryhodný, proto se nic nezobrazí.\n\nPoužijte veřejný certifikát nebo do televize nainstalujte svou certifikační autoritu. Zkontrolujte datum a čas v televizi.\n\nDalší pokus za 15 s.\nAdresu změníte podržením tlačítka Zpět.</string>
+    <string name="old_webview">Android System WebView v této televizi je příliš starý (verze %1$d, potřeba %2$d).\nAktualizujte ho v Google Play a spusťte aplikaci znovu.</string>
+    <string name="trust">Otisk souhlasí, důvěřovat</string>
+    <string name="refuse">Nedůvěřovat</string>
+    <string name="certificate_new">%1$s má vlastní certifikát. Porovnejte jeho otisk SHA-256 s otiskem vašeho dashboardu a jednou ho potvrďte.</string>
+    <string name="certificate_changed">POZOR: certifikát adresy %1$s se ZMĚNIL. Potvrďte jen, když víte proč (například přeinstalovaný dashboard).</string>
+    <string name="update_offer">Je k dispozici verze %1$s aplikace. Před instalací se Android zeptá.</string>
+    <string name="update_install">Stáhnout a nainstalovat</string>
+    <string name="update_later">Později</string>
+    <string name="update_downloading">Stahuji aktualizaci…</string>
+    <string name="update_failed">Aktualizace se nenainstalovala.</string>
+</resources>
