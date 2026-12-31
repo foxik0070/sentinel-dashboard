@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_title">Adresa Sentinel Dashboardu</string>
+    <string name="save">Připojit</string>
+    <string name="bad_address">Zadejte adresu HTTPS, například https://dashboard.example.org (bez cesty a jména uživatele).</string>
+    <string name="unreachable">Nelze otevřít %1$s\n%2$s\n\nDalší pokus za 15 s.\nAdresu změníte podržením tlačítka Zpět.</string>
+    <string name="bad_certificate">Certifikát adresy %1$s není důvěryhodný, proto se nic nezobrazí.\n\nPoužijte veřejný certifikát nebo do televize nainstalujte svou certifikační autoritu. Zkontrolujte datum a čas v televizi.\n\nDalší pokus za 15 s.\nAdresu změníte podržením tlačítka Zpět.</string>
+    <string name="old_webview">Android System WebView v této televizi je příliš starý (verze %1$d, potřeba %2$d).\nAktualizujte ho v Google Play a spusťte aplikaci znovu.</string>
+</resources>
