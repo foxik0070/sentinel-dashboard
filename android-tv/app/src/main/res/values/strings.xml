@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Sentinel Dashboard</string>
+    <string name="setup_title">Choose your Sentinel Dashboard, or type its address</string>
+    <string name="save">Connect</string>
+    <string name="bad_address">Enter an HTTPS address such as https://dashboard.example.org (no path, no user name).</string>
+    <string name="unreachable">Cannot open %1$s\n%2$s\n\nTrying again in 15 s.\nHold Back to change the address.</string>
+    <string name="bad_certificate">The certificate of %1$s is not trusted, so nothing is shown.\n\nUse a public certificate or install your certificate authority on the TV. Check the date and time of the TV.\n\nTrying again in 15 s.\nHold Back to change the address.</string>
+    <string name="old_webview">The Android System WebView of this TV is too old (version %1$d, needed %2$d).\nUpdate it in Google Play and start the application again.</string>
+    <string name="trust">The fingerprint matches, trust it</string>
+    <string name="refuse">Do not trust</string>
+    <string name="certificate_new">%1$s has its own certificate. Compare its SHA-256 fingerprint with the one of your dashboard and confirm it once.</string>
+    <string name="certificate_changed">WARNING: the certificate of %1$s has CHANGED. Confirm only if you know why (for example a reinstalled dashboard).</string>
+    <string name="update_offer">Version %1$s of the application is available. Android will ask before it installs it.</string>
+    <string name="update_install">Download and install</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Downloading the update…</string>
+    <string name="update_failed">The update was not installed.</string>
+</resources>
