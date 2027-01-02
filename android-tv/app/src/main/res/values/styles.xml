@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="App" parent="@android:style/Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@drawable/splash</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+
+    <!-- Read from three metres: the focused one is filled, not just outlined. -->
+    <style name="DashButton">
+        <item name="android:background">@drawable/button</item>
+        <item name="android:textColor">@color/button_text</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:minWidth">200dp</item>
+        <item name="android:paddingLeft">28dp</item>
+        <item name="android:paddingRight">28dp</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+</resources>
